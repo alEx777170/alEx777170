@@ -1,107 +1,190 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:6366f1&height=120&section=header&text=Alex%20Chavez&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,45:0f766e,100:06b6d4&height=195&section=header&text=ALEX%20CHAVEZ&desc=Full%20Stack%20Engineer%20%E2%80%A2%20Backend%20Architecture%20%E2%80%A2%20Cloud%20%26%20DevOps&fontSize=46&descSize=17&fontColor=ffffff&fontAlignY=40&descAlignY=66&animation=twinkling" alt="Alex Chavez Banner" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=1000&color=6366F1&center=true&vCenter=true&width=520&lines=Full+Stack+Developer+%F0%9F%9A%80;Backend+%26+DevOps+Engineer+%E2%98%81%EF%B8%8F;Ingenier%C3%ADa+de+Sistemas+%40+UNMSM+%F0%9F%8E%93)](https://git.io/typing-svg)
+  <a href="https://github.com/alEx777170">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=%3E+whoami+%E2%86%92+Systems+Engineering+%40+UNMSM;%3E+shipping+%E2%86%92+React+%E2%80%A2+TypeScript+%E2%80%A2+Spring+Boot+%E2%80%A2+Node.js;%3E+designing+%E2%86%92+REST+%E2%80%A2+GraphQL+%E2%80%A2+gRPC+%E2%80%A2+Microservices;%3E+deploying+%E2%86%92+Docker+%E2%80%A2+Kubernetes+(AKS)+%E2%80%A2+AWS+%26+Azure" alt="Typing Terminal" />
+  </a>
 
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/-Alex_Chavez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-chavez-969b56354)
-[![Email](https://img.shields.io/badge/-alex.chavezc@unmsm.edu.pe-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alex.chavezc@unmsm.edu.pe)
-[![GitHub](https://img.shields.io/badge/-@alEx777170-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/alEx777170)
-[![Location](https://img.shields.io/badge/-Lima,_Per%C3%BA-6366F1?style=flat-square&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Lima,Peru)
-
+  <p>
+    <a href="https://www.linkedin.com/in/alex-chavez-969b56354">
+      <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Alex_Chavez-06b6d4?style=for-the-badge&labelColor=0f172a&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+    </a>
+    <a href="mailto:alex.chavezc@unmsm.edu.pe">
+      <img src="https://img.shields.io/badge/Contacto-alex.chavezc%40unmsm.edu.pe-10b981?style=for-the-badge&labelColor=0f172a&logo=gmail&logoColor=34d399" alt="Email" />
+    </a>
+    <a href="https://maps.google.com/?q=Lima,Peru">
+      <img src="https://img.shields.io/badge/Base-Lima%2C_Per%C3%BA-14b8a6?style=for-the-badge&labelColor=0f172a&logo=googlemaps&logoColor=2dd4bf" alt="Ubicación" />
+    </a>
+  </p>
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<table>
+  <tr>
+    <td width="56%" valign="top">
 
-> **Full Stack & Backend/DevOps Developer** apasionado por diseñar y desplegar soluciones escalables orientadas a problemas reales. Estudiante de 8vo. ciclo de **Ingeniería de Sistemas en la UNMSM**, con experiencia en producción construyendo APIs interoperables, arquitecturas en la nube y automatización de despliegues.
+### ⚡ Ingeniería orientada a producción
 
-- 🏢 **Experiencia reciente:** Desarrollador Backend & DevOps en **VRIP-UNMSM** (API institucional OAI-PMH 2.0 / CERIF-PeruCRIS validada ante CONCYTEC con Docker y Nginx)
-- 🎯 **Enfocado en:** Desarrollo Full Stack, Microservicios, APIs (REST, GraphQL, gRPC) y Optimización de Bases de Datos
-- ☁️ **Cloud & DevOps:** Docker, Kubernetes (AKS), AWS, Azure, CI/CD GitOps con GitHub Actions y observabilidad con OpenTelemetry
-- 💼 **Disponible para:** Oportunidades como **Full Stack / Backend / DevOps Developer**
+Construyo aplicaciones **end-to-end** donde la experiencia de usuario y la solidez de infraestructura van de la mano. Actualmente curso el **8vo. ciclo de Ingeniería de Sistemas en la UNMSM** y cuento con experiencia real llevando servicios institucionales a producción.
+
+- 🏛️ **VRIP – UNMSM** *(Backend & DevOps)*: Desarrollé, dockericé y publiqué con **Nginx** la API institucional de metadatos de investigación bajo estándar **OAI-PMH 2.0** y perfil **CERIF/PeruCRIS**, superando validaciones técnicas de **CONCYTEC**.
+- 🧩 **Arquitectura & Datos**: Diseño de microservicios y APIs (`REST`, `GraphQL`, `gRPC`) respaldados por motores relacionales y NoSQL optimizados (indexación, *partitioning*, *sharding* y caché con Redis).
+- 🔭 **Cultura DevOps**: Infraestructura como código en **AWS / Azure**, orquestación en **Kubernetes (AKS)**, flujos **GitOps CI/CD** con GitHub Actions y trazabilidad con **OpenTelemetry**.
+
+    </td>
+    <td width="44%" valign="top">
+
+```yaml
+apiVersion: profile.dev/v1
+kind: SoftwareEngineer
+metadata:
+  name: alex-chavez
+  handle: "@alEx777170"
+  location: Lima, PE
+spec:
+  university: UNMSM (8vo ciclo)
+  roles:
+    - Full Stack Developer
+    - Backend & DevOps Engineer
+  protocols: [REST, GraphQL, gRPC, OAI-PMH]
+  cloud_native:
+    containers: [Docker, Kubernetes/AKS]
+    providers: [AWS, Azure, Oracle Cloud]
+    observability: OpenTelemetry + ELK
+  availability: "Open to Work 🚀"
+```
+
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🛠️ Stack Técnico
+## 🧰 Arsenal Tecnológico
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>🎨 Frontend & Mobile UI</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css&theme=dark" alt="Frontend Icons" />
+      </p>
+      <sub><code>React 18</code> · <code>React Native</code> · <code>Next.js</code> · <code>TypeScript</code> · <code>Estado en Tiempo Real</code> · <code>Testing E2E</code></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>⚙️ Backend & APIs</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,java,spring,py,fastapi,graphql&theme=dark" alt="Backend Icons" />
+      </p>
+      <sub><code>NestJS</code> · <code>Express</code> · <code>Spring Boot</code> · <code>FastAPI</code> · <code>REST</code> · <code>GraphQL</code> · <code>gRPC</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>🗄️ Motores de Datos & Analítica</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="Database Icons" />
+      </p>
+      <p>
+        <img src="https://custom-icon-badges.demolab.com/badge/Oracle_Autonomous_DB-PL%2FSQL-F80000?style=flat-square&labelColor=0f172a&logo=database&logoColor=ff4d4d" alt="Oracle Cloud DB" />
+        <img src="https://img.shields.io/badge/XGBoost_%26_Scikit--Learn-10b981?style=flat-square&labelColor=0f172a&logo=python&logoColor=34d399" alt="ML" />
+      </p>
+      <sub><code>PostgreSQL</code> · <code>Oracle 21c/26ai</code> · <code>MySQL</code> · <code>MongoDB</code> · <code>Redis</code></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>☁️ Cloud, DevOps & Observabilidad</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,githubactions,nginx,linux,git&theme=dark" alt="DevOps Icons" />
+      </p>
+      <sub><code>AWS (EC2, RDS, S3, Lambda)</code> · <code>Azure AKS</code> · <code>GitOps CI/CD</code> · <code>Nginx</code> · <code>OpenTelemetry</code></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Proyectos en Vitrina
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🦙 <a href="https://github.com/alEx777170/sistema-gestion-reserva-pampa-galeras">Reserva Nacional Pampa Galeras</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Full_Stack_%2B_Cloud-10b981?style=flat-square&labelColor=0f172a" />
+        <img src="https://img.shields.io/badge/mTLS_Oracle_Cloud-06b6d4?style=flat-square&labelColor=0f172a" />
+      </p>
+      <p>Plataforma web transaccional y motor de <b>35 reportes PDF en vivo</b> para gestión de visitas y conservación UICN. Contenedorizada en Docker multi-etapa y conectada por wallet mTLS a Oracle Autonomous Database.</p>
+      <p><code>React 18</code> <code>Express</code> <code>Oracle 26ai</code> <code>PL/SQL</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗺️ <a href="https://github.com/alEx777170/miniproyecto_IA_01">IA Logística Lima (Greedy vs A*)</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Algoritmos_IA-06b6d4?style=flat-square&labelColor=0f172a" />
+        <img src="https://img.shields.io/badge/Google_Maps_API-14b8a6?style=flat-square&labelColor=0f172a" />
+      </p>
+      <p>Optimizador interactivo para el Problema del Viajante (<b>TSP</b>) en reparto urbano. Compara implementaciones propias de búsqueda informada <b>A*</b> (heurística Haversine) y <b>Greedy</b> sobre matrices asimétricas de tráfico real.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Distance Matrix API</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/alEx777170/modelo_predictivo_dengue">BI & Predicción Epidemiológica</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Data_Engineering-10b981?style=flat-square&labelColor=0f172a" />
+        <img src="https://img.shields.io/badge/%2B21k_Registros-0ea5e9?style=flat-square&labelColor=0f172a" />
+      </p>
+      <p>Pipeline ETL y modelo predictivo con <b>XGBoost</b> integrado a un Data Mart dimensional en PostgreSQL para simular escenarios climáticos (El Niño/La Niña) y proyectar incidencia de dengue hasta 2030.</p>
+      <p><code>Python</code> <code>XGBoost</code> <code>Scikit-learn</code> <code>PostgreSQL</code> <code>Pandas</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/alEx777170/rmasterclass-landing-page">RMasterclass Web Platform</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Frontend_Architecture-06b6d4?style=flat-square&labelColor=0f172a" />
+        <img src="https://img.shields.io/badge/Lead_Conversion-10b981?style=flat-square&labelColor=0f172a" />
+      </p>
+      <p>Aplicación web moderna de alta conversión para asesoría académica personalizada, optimizada en rendimiento, tipografía y flujos directos de captación de leads vía WhatsApp.</p>
+      <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>🔍 Ver enfoque de Arquitectura, Base de Datos y Calidad de Software (clic para desplegar)</b></summary>
+  <br />
+
+  - **Rendimiento en Bases de Datos:** Diseño de esquemas relacionales y documentales aplicando indexación compuesta, particionamiento, búsqueda *full-text*, *sharding*, procedimientos almacenados PL/SQL, *triggers* de control y caché distribuido con **Redis**.
+  - **Despliegues Confiables:** Contenedorización multi-etapa con **Docker**, *reverse proxy* con **Nginx**, automatización **CI/CD** mediante **GitHub Actions** y monitoreo con **ELK Stack + OpenTelemetry**.
+  - **Calidad Frontend & UX:** Interfaces escalables orientadas al usuario final, accesibilidad **WCAG 2.1** y aseguramiento de calidad con pruebas **unitarias, de integración y E2E**.
+
+</details>
+
+---
+
+## 📡 Telemetría en GitHub
 
 <div align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alEx777170&theme=github_dark" alt="GitHub Contribution Graph & Overview" />
+</div>
 
-**Frontend**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Oracle](https://custom-icon-badges.demolab.com/badge/Oracle-F80000?style=flat-square&logo=database&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Cloud, DevOps & Observability**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://custom-icon-badges.demolab.com/badge/AWS-232F3E?style=flat-square&logo=aws&logoColor=white)
-![Azure](https://custom-icon-badges.demolab.com/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=alEx777170&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=1e293b&ring=10b981&fire=06b6d4&currStreakLabel=10b981&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alEx777170&theme=github_dark" alt="Languages Breakdown" />
 </div>
 
 ---
 
-## 🚀 Proyectos Destacados
-
-- 🦙 **[Sistema de Gestión – Reserva Nacional Pampa Galeras](https://github.com/alEx777170/sistema-gestion-reserva-pampa-galeras)** — Aplicación web transaccional y motor de 35 reportes PDF en vivo con **React 18, Node.js/Express, PL/SQL, Docker** y **Oracle Autonomous Database (mTLS en Oracle Cloud)**.
-- 🗺️ **[IA Logística Lima – Optimizador de Rutas (Greedy vs A*)](https://github.com/alEx777170/miniproyecto_IA_01)** — Optimizador interactivo de ruteo urbano (TSP) sobre tráfico real con **React, TypeScript, Tailwind CSS** y **Google Maps Directions / Distance Matrix API**.
-- 📊 **[Sistema BI & Modelo Predictivo de Dengue](https://github.com/alEx777170/modelo_predictivo_dengue)** — Pipeline ETL y analítica predictiva end-to-end con **Python, XGBoost, Scikit-learn** y Data Mart en **PostgreSQL** (+21,000 registros).
-- 🎓 **[RMasterclass – Landing Page](https://github.com/alEx777170/rmasterclass-landing-page)** — Plataforma orientada a conversión y captación de leads desarrollada con **Next.js, React, TypeScript** y **Tailwind CSS**.
-
----
-
-## 📈 GitHub Analytics
-
 <div align="center">
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alEx777170&theme=github_dark"/>
-  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alEx777170&theme=github_dark"/>
+  <h3>⚡ ¿Construimos algo escalable juntos?</h3>
+  <p>Disponible para integrarme a equipos de ingeniería como <b>Full Stack</b>, <b>Backend</b> o <b>DevOps Developer</b>.</p>
+  <p>
+    <a href="mailto:alex.chavezc@unmsm.edu.pe">
+      <img src="https://img.shields.io/badge/Escribir_al_Correo-10b981?style=for-the-badge&labelColor=0f172a&logo=gmail&logoColor=34d399" alt="Correo" />
+    </a>
+    <a href="https://www.linkedin.com/in/alex-chavez-969b56354">
+      <img src="https://custom-icon-badges.demolab.com/badge/Conectar_en_LinkedIn-06b6d4?style=for-the-badge&labelColor=0f172a&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+    </a>
+  </p>
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=alEx777170&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=6366f1&ring=6366f1&fire=f97316&currStreakLabel=6366f1&dates=8b949e"/>
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Open to Work
-
-**Busco oportunidades como Full Stack, Backend o DevOps Developer donde pueda aportar soluciones robustas en producción, seguir aprendiendo junto a grandes equipos y generar impacto real.**
-
-[![Hire Me](https://img.shields.io/badge/📩_Contáctame-6366F1?style=for-the-badge)](mailto:alex.chavezc@unmsm.edu.pe)
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/Ver_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-chavez-969b56354)
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0f0f0f&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0:06b6d4,50:0f766e,100:020617&height=90&section=footer" alt="Footer" />
