@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Alex Chavez - Full Stack, Backend, Cloud y DevOps">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.5" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="220" rx="14" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.12">
+    <circle cx="90" cy="40" r="3"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="260" cy="170" r="2"><animate attributeName="opacity" values="0.9;0.1;0.9" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="520" cy="30" r="2.5"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="180" r="3"><animate attributeName="opacity" values="0.8;0.1;0.8" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="920" cy="55" r="2"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="640" cy="120" r="2"><animate attributeName="opacity" values="0.9;0.1;0.9" dur="3.2s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="500" y="102" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="6" fill="#ffffff">ALEX CHAVEZ</text>
+  <rect x="380" y="120" width="240" height="3" rx="1.5" fill="url(#line)"/>
+  <text x="500" y="158" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="19" fill="#d1fae5">Full Stack  |  Backend  |  Cloud &amp; DevOps</text>
+  <text x="500" y="188" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="14" fill="#a7f3d0" opacity="0.85">Ingenieria de Sistemas - UNMSM - Lima, Peru</text>
+</svg>

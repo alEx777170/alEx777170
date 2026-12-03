@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,45:0f766e,100:06b6d4&height=195&section=header&text=ALEX%20CHAVEZ&desc=Full%20Stack%20Engineer%20%E2%80%A2%20Backend%20Architecture%20%E2%80%A2%20Cloud%20%26%20DevOps&fontSize=46&descSize=17&fontColor=ffffff&fontAlignY=40&descAlignY=66&animation=twinkling" alt="Alex Chavez Banner" />
+  <img width="100%" src="assets/banner.svg" alt="Alex Chavez Banner" />
 
   <a href="https://github.com/alEx777170">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=%3E+whoami+%E2%86%92+Systems+Engineering+%40+UNMSM;%3E+shipping+%E2%86%92+React+%E2%80%A2+TypeScript+%E2%80%A2+Spring+Boot+%E2%80%A2+Node.js;%3E+designing+%E2%86%92+REST+%E2%80%A2+GraphQL+%E2%80%A2+gRPC+%E2%80%A2+Microservices;%3E+deploying+%E2%86%92+Docker+%E2%80%A2+Kubernetes+(AKS)+%E2%80%A2+AWS+%26+Azure" alt="Typing Terminal" />
@@ -20,10 +20,6 @@
 
 ---
 
-<table>
-  <tr>
-    <td width="56%" valign="top">
-
 ### ⚡ Ingeniería orientada a producción
 
 Construyo aplicaciones **end-to-end** donde la experiencia de usuario y la solidez de infraestructura van de la mano. Actualmente curso el **8vo. ciclo de Ingeniería de Sistemas en la UNMSM** y cuento con experiencia real llevando servicios institucionales a producción.
@@ -31,9 +27,6 @@ Construyo aplicaciones **end-to-end** donde la experiencia de usuario y la solid
 - 🏛️ **VRIP – UNMSM** *(Backend & DevOps)*: Desarrollé, dockericé y publiqué con **Nginx** la API institucional de metadatos de investigación bajo estándar **OAI-PMH 2.0** y perfil **CERIF/PeruCRIS**, superando validaciones técnicas de **CONCYTEC**.
 - 🧩 **Arquitectura & Datos**: Diseño de microservicios y APIs (`REST`, `GraphQL`, `gRPC`) respaldados por motores relacionales y NoSQL optimizados (indexación, *partitioning*, *sharding* y caché con Redis).
 - 🔭 **Cultura DevOps**: Infraestructura como código en **AWS / Azure**, orquestación en **Kubernetes (AKS)**, flujos **GitOps CI/CD** con GitHub Actions y trazabilidad con **OpenTelemetry**.
-
-    </td>
-    <td width="44%" valign="top">
 
 ```yaml
 apiVersion: profile.dev/v1
@@ -54,10 +47,6 @@ spec:
     observability: OpenTelemetry + ELK
   availability: "Open to Work 🚀"
 ```
-
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -187,4 +176,4 @@ spec:
   </p>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0:06b6d4,50:0f766e,100:020617&height=90&section=footer" alt="Footer" />
+<img width="100%" src="assets/footer.svg" alt="Footer" />

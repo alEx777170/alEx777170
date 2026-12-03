@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-label="Footer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="0.5" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="70" rx="12" fill="url(#bg)"/>
+  <text x="500" y="42" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#ecfeff">&gt; gracias por visitar mi perfil_</text>
+</svg>
